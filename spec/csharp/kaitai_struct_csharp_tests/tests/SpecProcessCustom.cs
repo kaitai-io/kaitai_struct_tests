@@ -26,9 +26,9 @@ namespace Kaitai
 {
     public class MyCustomFx : CustomDecoder
     {
-        private int key;
+        private long key;
         
-        public MyCustomFx(int k, bool flag, byte[] someBytes)
+        public MyCustomFx(long k, bool flag, byte[] someBytes)
         {
             key = flag ? k : -k;
         }
